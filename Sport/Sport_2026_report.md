@@ -6,10 +6,10 @@
 | F      |     216 |
 | S      |      18 |
 | L      |      15 |
-| K      |      10 |
+| K      |      13 |
 | B      |       7 |
-| C      |       5 |
-| Total  |     271 |
+| C      |       7 |
+| Total  |     276 |
 
 ## Summary
 - **Total distance run on treadmill:** 797.66 km
@@ -19,8 +19,8 @@
 - **Total distance skating:** 103.51 km
 - **Total number of sets (strength training):** 10,629
 - **Average number of sets (strength training):** 48.76
-- **Total number of climbs:** 27
-- **Average number of climbs:** 5.40
+- **Total number of climbs:** 33
+- **Average number of climbs:** 4.71
 
 ## Average Speeds
 - **Treadmill running:** 10.13 km/h
